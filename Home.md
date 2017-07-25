@@ -1,4 +1,3 @@
-Welcome to the masa.m3u wiki!
 #EXTM3U
  
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Universal_Channel_Logo_2013.svg/2000px-Universal_Channel_Logo_2013.svg.png",Universal
